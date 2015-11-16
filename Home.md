@@ -1,6 +1,8 @@
 # timegrid
+> An online service reservation web app for businesses and customers. In **Laravel 5**.
 
 ## Current Status
+
 
 **timegrid** is currently on **beta** stage and willing to accomplish the following goals for the next stable release:
 
