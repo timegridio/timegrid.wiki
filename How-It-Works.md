@@ -8,6 +8,14 @@ The application intends to be **simple to use** and flexible enough to adopt as 
 
 > **ADVICE:** So far **timegrid** allows **date** reservation. **date and time** reservations is under development.
 
+## Non-Functional key Features
+
+  * Usability: **i18n ready**, **responsive**.
+  * Simplicity: **only key functions**, **friendly dialog**
+  * Scalability: **laravel based**, **third party mailing**, **backend**
+  * Exploitability: **SaaS**
+  * Open Source: **AGPL**
+
 ## Dictionary
 
 ### Models
