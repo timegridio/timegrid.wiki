@@ -1,5 +1,13 @@
 # How It Works
 
+## Purpose
+
+**timegrid** is an online reservation application. As an intermediate party, it allows **businesses** and **customers** to handle these *bookings* through web capabilities.
+
+The application intends to be **simple to use** and flexible enough to adopt as many industry sectors as possible. This means that there exist different *reservation strategies* and that **timegrid** tries to handle as much of these situations as possible.
+
+> **ADVICE:** So far **timegrid** allows **date** reservation. **date and time** reservations is under development.
+
 ## Dictionary
 
 ### Models
