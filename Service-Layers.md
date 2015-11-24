@@ -1,6 +1,6 @@
 # Concierge
 
-## makeReservation
+## makeReservation()
 
 ```
 makeReservation:request(
