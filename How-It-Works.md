@@ -26,3 +26,8 @@ The application intends to be **simple to use** and flexible enough to adopt as 
   * **Service**: Is the representation of a *service* provided by a **business**, which requires a previous *reservation* of date and time to be *served*.
   * **Appointment**: (aka. reservation, booking) Is the representation of a *reservation* of *date and time* for a **service** provided to a **contact** by a **business**.
   * **Vacancy**: (aka. availability, free slot) Is the representation of a *block of time* that is *available* for being *reserved* under certain conditions.
+
+### Service Layers
+
+  * **ConciergeServiceLayer**: Handles the top-most high level requests for booking and vacancy queries from users.
+  * **AvailabilityServiceLayer**: Calculates the real availability based on registered Vacacncies (stored availability) and registered Appointments (stored bookings).
