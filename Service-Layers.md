@@ -1,4 +1,4 @@
-# Responsability Chain for requests
+# Responsibility Chain for requests
 
 > DRAFT
 
