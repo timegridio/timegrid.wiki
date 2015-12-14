@@ -1,6 +1,7 @@
 # Unit Tests
 
 You will need to either [create a DB or change the credentials](https://github.com/alariva/timegrid/blob/master/phpunit.xml#L25) for testing.
+
     phpunit
 
 # Integration Tests
