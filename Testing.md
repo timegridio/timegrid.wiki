@@ -24,7 +24,7 @@ You will need to either [create a DB or change the credentials](https://github.c
 
     # Run Tests
 
-    phpunit tests/integration
+    phpunit tests/acceptance
 
 # Code-Climate Coverage Report
 
