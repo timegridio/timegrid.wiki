@@ -1,4 +1,4 @@
-Using the homestead environment allow you to easily setup your local environment to get up and running quickly and easily without having to worry too much about setting up a web and database server. This page aims at providing a guide to the additional steps required from the standard Laravel Homestead install.
+Using the [Homestead](https://laravel.com/docs/5.2/homestead) environment allow you to easily setup your local environment to get up and running quickly and easily without having to worry too much about setting up a web and database server. This page aims at providing a guide to the additional steps required from the standard Laravel Homestead install.
 
 ## 1. Install Laravel Homestead
 
