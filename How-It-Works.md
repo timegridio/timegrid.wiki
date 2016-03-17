@@ -6,8 +6,6 @@
 
 The application intends to be **simple to use** and flexible enough to adopt as many industry sectors as possible. This means that there exist different *reservation strategies* and that **timegrid** tries to handle as much of these situations as possible.
 
-> **ADVICE:** So far **timegrid** allows **date** reservation. **date and time** reservations is under development.
-
 ## Non-Functional key Features
 
   * Usability: **i18n ready**, **responsive**.
