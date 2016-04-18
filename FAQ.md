@@ -1,6 +1,6 @@
 # Frequently Asked Questions
 
-## What is the difference between Timegird and Timegrid.io ?
+## What's the difference between Timegird and Timegrid.io ?
 
 **Timegrid** is the web application (software piece) that runs the reservation platform. **Timegrid.io** is a website that runs Timegrid to provide a reservation platform for a certain marketplace.
 
@@ -30,7 +30,7 @@ Consider starting with [up-for-grabs](https://github.com/timegridio/timegrid/lab
 
 ## What languages is timegrid on?
 
-The primary languages is English and the secondary is Spanish. If you are a translator or want to help on translation please let me know.
+The primary language is **English** and the secondary is **Spanish**. If you are a translator or want to help on translation please let me know.
 
 ## I like the whole idea, but I don't understand the UI/UX
 
