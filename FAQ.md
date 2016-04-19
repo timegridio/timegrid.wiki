@@ -36,6 +36,10 @@ The primary language is **English** and the secondary is **Spanish**. If you are
 
 You are not alone. And I know it. The navigation, wordings and layouts are still work in progress and I will become better soon. UX/UI Designer? Your expertise is welcome!.
 
+## I'm a Sr.+++ master premium talent developer and you are doing it all wrong
+
+That's cool. Welcome aboard!
+
 ## I have lots of ideas and suggestions!
 
 Your ideas and suggestions are welcome. I can't promise adding all of them to the roadmap, but it's always nice to give it a try. If you also want to start contributing I'll be available for chat/call on the following basis:
