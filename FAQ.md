@@ -12,7 +12,7 @@ As a **business owner/service provider**, you may implement online booking with 
 
 ## Is Timegrid currently stable for production?
 
-**No.** Despite Timegrid is stable as a **beta**, it is still under heavy development. At this point we are working hard on preparing the release candidate for a reliable software piece that can be used for commercial use.
+**No.** Despite Timegrid is stable as a **beta**, it is still under heavy development. At this point we are working hard on preparing the release candidate for a reliable software piece suitable for commercial use.
 
 ## May I use Timegrid for commercial purposes?
 
