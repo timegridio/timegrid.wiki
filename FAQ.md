@@ -32,9 +32,9 @@ Consider starting with [up-for-grabs](https://github.com/timegridio/timegrid/lab
 
 The primary language is **English** and the secondary is **Spanish**. If you are a translator or want to help on translation please let me know.
 
-## I like the whole idea, but I don't understand the UI/UX
+## I like the whole thing, but I don't understand the UI/UX
 
-You are not alone. And I know it. The navigation, wordings and layouts are still work in progress and I will become better soon. UX/UI Designer? Your expertise is welcome!.
+You are not alone. And I know it. The navigation, wordings and layouts are still work in progress and it will become better sooner than later. UX/UI Designer? Your expertise is welcome!.
 
 ## I'm a Sr.+++ master premium talent developer and you are doing it all wrong
 
