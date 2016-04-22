@@ -38,7 +38,7 @@ This will create a virtual host mapping for the `timegrid.app` (in theory you do
 
 # 4. Update Homestead after.sh script
 
-This is the file that you need to modify in order to run additional commands when the Homestead VM is provisioned.
+We will now ask Homestead to install required PHP extensions for provisioning.
 
 Add this to your after.sh file:
 
@@ -46,7 +46,7 @@ Add this to your after.sh file:
     sudo apt-get update
     sudo apt-get install php7.0-intl
 
-This will enable the PHP intl extension.
+This will [enable the PHP intl extension](https://github.com/timegridio/timegrid/blob/master/TROUBLESHOOTING.md#call-to-undefined-function-locale_get_primary_language).
 
 # 5. Configure your .env file
 
