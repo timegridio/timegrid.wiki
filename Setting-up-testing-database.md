@@ -39,3 +39,9 @@ You should be ready to run unit tests with **phpunit**:
 ## Test Coverage
 
 You will find the [current test coverage status on CodeClimate](https://codeclimate.com/github/timegridio/timegrid/coverage?sort=covered_percent&sort_direction=desc)
+
+## Generating local test coverage report
+
+To generate your own local report you need to enable [xdebug](https://xdebug.org/) and enable the `logging` directive on [`phpunit.xml`](https://github.com/timegridio/timegrid/blob/master/phpunit.xml#L12)
+
+The reports will be generated on `build/logs/`
