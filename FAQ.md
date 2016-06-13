@@ -12,7 +12,7 @@ As a **business owner/service provider**, you may implement online booking with 
 
 ## Is Timegrid currently stable for production?
 
-**No.** Despite Timegrid is stable as a **beta**, it is still under heavy development. At this point we are working hard on preparing the release candidate for a reliable software piece suitable for commercial use.
+**Not just yet.** Despite Timegrid is stable as a **beta**, it is still under heavy development. At this point we are working hard on preparing the release candidate for a reliable software piece suitable for commercial use.
 
 ## May I use Timegrid for commercial purposes?
 
@@ -34,17 +34,14 @@ The primary language is **English** and the secondary is **Spanish**. If you are
 
 ## I like the whole thing, but I don't understand the UI/UX
 
-You are not alone. And I know it. The navigation, wordings and layouts are still work in progress and it will become better sooner than later. UX/UI Designer? Your expertise is welcome!.
-
-## I'm a Sr.+++ master premium talent developer and you are doing it all wrong
-
-That's cool. Welcome aboard!
+You are not alone. And I know it. The navigation, wordings and layouts are still work in progress and it will become better sooner than later. UX/UI Designer? Your suggestions are welcome!.
 
 ## I have lots of ideas and suggestions!
 
-Your ideas and suggestions are welcome. I can't promise adding all of them to the roadmap, but it's always nice to give it a try. If you also want to start contributing I'll be available for chat/call on the following basis:
+Your ideas and suggestions are welcome.
 
-  * Fridays 15:00 to 16:00 GMT
-  * Mondays 23:00 to 00:00 GMT
+Feel free to book a Gitter/Skype: [timegrid.io/dev](https://timegrid.io/dev) and let's get this started!
+
+
 
 
