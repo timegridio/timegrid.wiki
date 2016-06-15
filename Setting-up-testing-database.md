@@ -9,19 +9,21 @@ Make sure you have already installed timegrid and updated composer packages with
 ## Steps
 
 From your command-line, access to the *mysql prompt*.
-
+    
     mysql -u root -p
 
-Create a database called `testing_timegrid`:
+Once into the *MySQL* console
 
+    -- Create a database called `testing_timegrid`:
+    
     CREATE DATABASE testing_timegrid;
-
-Create a user with the same name:
-
+    
+    -- Create a user with the same name:
+    
     CREATE USER 'testing_timegrid'@'localhost' IDENTIFIED BY 'testing_timegrid';
-
-Grant all permissions:
-
+    
+    -- Grant all permissions:
+    
     GRANT ALL PRIVILEGES ON `testing_timegrid`.* TO 'testing_timegrid'@'localhost';
 
 Logout from *mysql prompt*
