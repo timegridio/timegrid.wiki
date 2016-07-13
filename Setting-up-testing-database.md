@@ -51,3 +51,9 @@ You may run:
 Or enable [xdebug](https://xdebug.org/) and the `logging` directive on [`phpunit.xml`](https://github.com/timegridio/timegrid/blob/master/phpunit.xml#L12)
 
 The reports will be generated on the `build/` directory.
+
+## Troubleshooting
+
+If it seems like the environment is incorrect when you run tests. Before running them, make sure your config is not cached:
+
+    php artisan config:clear
