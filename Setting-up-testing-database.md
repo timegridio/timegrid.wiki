@@ -57,3 +57,13 @@ The reports will be generated on the `build/` directory.
 If it seems like the environment is incorrect when you run tests. Before running them, make sure your config is not cached:
 
     php artisan config:clear
+
+## Known Random Failures
+
+Due to random generated data, some test cases may randomly fail.
+
+Follows a list of failures that can be retried and get them pass.
+
+    1) ManagerBusinessServiceControllerTest::it_shows_the_business_service_page_for_management
+
+> They are, of course, marked for improvement on either the test or production code to handle those annoying border scenarios.
