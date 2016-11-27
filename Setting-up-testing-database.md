@@ -73,5 +73,6 @@ Follows a list of failures that can be retried and get them pass.
 
     1) UserAgendaControllerTest::it_takes_a_reservation_with_timeslot_on_shifted_timezone
 
+    1) ManagerSearchControllerTest::it_finds_an_appointment_by_code
 
 > They are, of course, marked for improvement on either the test or production code to handle those annoying border scenarios.
