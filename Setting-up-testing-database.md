@@ -71,4 +71,7 @@ Follows a list of failures that can be retried and get them pass.
     1) SeedingUnitTest::it_creates_a_demo_scenario
     Illuminate\Database\QueryException: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry
 
+    1) UserAgendaControllerTest::it_takes_a_reservation_with_timeslot_on_shifted_timezone
+
+
 > They are, of course, marked for improvement on either the test or production code to handle those annoying border scenarios.
