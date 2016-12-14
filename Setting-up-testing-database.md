@@ -75,4 +75,6 @@ Follows a list of failures that can be retried and get them pass.
 
     1) ManagerSearchControllerTest::it_finds_an_appointment_by_code
 
+    1) UserContactControllerTest::it_can_change_nin_of_a_contact
+
 > They are, of course, marked for improvement on either the test or production code to handle those annoying border scenarios.
