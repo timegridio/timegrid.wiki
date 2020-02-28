@@ -8,4 +8,4 @@ There are lot's of things to enhance. Feel free to contact me, a hand will be we
 
 You are welcome to join the development community:
 
-[![Reserve Your Seat](http://i.imgur.com/pgkEz87.png)](https://timegrid.io/dev)
+https://gitter.im/timegrid-development/community
